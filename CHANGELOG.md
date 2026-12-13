@@ -1,6 +1,9 @@
 Changelog
 ===========
 
+* 0.1.6
+    * Update tools.deps.edn to 0.9.48
+
 * 0.1.5
     * Rename config dir from .cli-config to .cljconf
 
